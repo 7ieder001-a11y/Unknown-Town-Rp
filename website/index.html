@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="الموقع الرسمي لسيرفر Unknown Town RP - انضم الآن لأفضل تجربة حياة واقعية في فايف ام">
+    <title>Unknown Town RP | سيرفر الحياة الواقعية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Tajawal:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-elements">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="Unknown Town RP" class="logo-img">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#features">المميزات</a></li>
+                <li><a href="rules.html">القوانين</a></li>
+                <li><a href="store.html">المتجر</a></li>
+                <li><a href="#team">الإدارة</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://discord.gg/yourdiscord" target="_blank" class="btn btn-outline">
+                    <i class="fa-brands fa-discord"></i> الديسكورد
+                </a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        
+        <!-- Floating Decorative Elements -->
+        <div class="floating-deco deco-1 glass-panel">
+            <i class="fa-solid fa-car-side text-gradient"></i>
+        </div>
+        <div class="floating-deco deco-2 glass-panel">
+            <i class="fa-solid fa-gun text-gradient"></i>
+        </div>
+        <div class="floating-deco deco-3 glass-panel">
+            <i class="fa-solid fa-sack-dollar text-gradient"></i>
+        </div>
+        <div class="floating-deco deco-4 glass-panel">
+            <i class="fa-solid fa-handcuffs text-gradient"></i>
+        </div>
+
+        <div class="hero-content container">
+            <div class="hero-badge">
+                <span class="pulse-dot"></span> السيرفر مفتوح الآن
+            </div>
+            <h1 class="hero-title">تجربة <span class="text-gradient">الرول بلاي</span><br>التي تبحث عنها</h1>
+            <p class="hero-subtitle">انضم إلى مجتمع Unknown Town RP واستمتع بأفضل أنظمة الحياة الواقعية، سيارات حصرية، واقتصاد متوازن مبني على أسس حقيقية.</p>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-glow" id="playBtn" onclick="copyIP()">
+                    <i class="fa-solid fa-gamepad"></i> العب الآن
+                </button>
+                <a href="#features" class="btn btn-secondary">
+                    <i class="fa-solid fa-arrow-down"></i> استكشف المزيد
+                </a>
+            </div>
+            
+            <div class="server-stats">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="player-count">128</span>
+                        <span class="stat-label">لاعب متصل</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-server"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-value">12ms</span>
+                        <span class="stat-label">سرعة الاستجابة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">لماذا <span class="text-gradient">Unknown Town RP؟</span></h2>
+                <p class="section-desc">نقدم لك أنظمة حصرية ومميزات تجعل تجربتك لا تُنسى</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-car-side"></i></div>
+                    <h3>سيارات حصرية</h3>
+                    <p>مجموعة ضخمة من السيارات الحقيقية والمعدلة خصيصاً لتناسب أذواق جميع اللاعبين مع نظام قيادة واقعي.</p>
+                </div>
+                
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
+                    <h3>اقتصاد واقعي</h3>
+                    <p>نظام اقتصادي متوازن وصعب يضمن لك متعة اللعب واستمرارية التقدم في بناء ثروتك من الصفر.</p>
+                </div>
+                
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>وظائف وأعمال</h3>
+                    <p>العديد من الوظائف القانونية والغير قانونية، يمكنك أن تكون شرطي، طبيب، ميكانيكي، أو حتى رئيس عصابة.</p>
+                </div>
+                
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>حماية قوية</h3>
+                    <p>نظام حماية متطور (Anti-Cheat) يضمن بيئة لعب نظيفة وخالية من المخربين والغشاشين.</p>
+                </div>
+                
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-users-gear"></i></div>
+                    <h3>إدارة محترفة</h3>
+                    <p>طاقم إداري متواجد على مدار الساعة لحل مشاكلك ومساعدتك في أي وقت لضمان أفضل تجربة.</p>
+                </div>
+                
+                <div class="feature-card glass-panel">
+                    <div class="feature-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>برمجة خاصة</h3>
+                    <p>سكربتات حصرية ومبرمجة خصيصاً لسيرفرنا لتقديم تجربة مختلفة عن باقي السيرفرات.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rules Teaser Section -->
+    <section id="rules" class="rules-teaser section">
+        <div class="container rules-container glass-panel">
+            <div class="rules-content">
+                <h2>قوانين السيرفر <span class="text-gradient">الأساسية</span></h2>
+                <p>للحفاظ على جودة الحياة الواقعية (Roleplay)، نرجو من جميع اللاعبين الالتزام بالقوانين. المخالفات قد تعرضك للحظر.</p>
+                <ul class="rules-list">
+                    <li><i class="fa-solid fa-check text-gradient"></i> احترام جميع اللاعبين والإدارة.</li>
+                    <li><i class="fa-solid fa-check text-gradient"></i> يمنع القتل العشوائي (RDM) أو صدم الناس عشوائياً (VDM).</li>
+                    <li><i class="fa-solid fa-check text-gradient"></i> يجب تقييم حياتك دائماً (Fear RP).</li>
+                    <li><i class="fa-solid fa-check text-gradient"></i> يمنع الخروج من الشخصية (Fail RP).</li>
+                </ul>
+                <a href="rules.html" class="btn btn-outline" style="margin-top: 20px;">عرض القوانين كاملة</a>
+            </div>
+            <div class="rules-image">
+                <div class="shield-icon">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="logo.png" alt="Unknown Town RP" class="logo-img">
+                </div>
+                <p>سيرفر الحياة الواقعية الأفضل في الشرق الأوسط. انضم إلينا اليوم وابدأ قصتك.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#features">المميزات</a></li>
+                    <li><a href="#rules">القوانين</a></li>
+                    <li><a href="#">التقديم على الإدارة</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-social">
+                <h3>تواصل معنا</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Unknown Town RP. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-icon"><i class="fa-solid fa-check-circle"></i></div>
+        <div class="toast-content">
+            <h4>تم النسخ!</h4>
+            <p>تم نسخ IP السيرفر بنجاح.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
